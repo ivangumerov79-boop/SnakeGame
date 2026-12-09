@@ -1,0 +1,23 @@
+[33mcommit 8bf6aa857c2eff65e9419064e912e14c07a06da1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m
+Author: ivangumerov79-boop <ivangumerov79@gmail.com>
+Date:   Wed Dec 9 15:31:55 2026 +0500
+
+    Добавлена еда
+
+[33mcommit e45e140225528914d0448b20245e5f0d1d4348b3[m[33m ([m[1;32mfeature/snake-body[m[33m)[m
+Author: ivangumerov79-boop <ivangumerov79@gmail.com>
+Date:   Wed Dec 9 15:09:41 2026 +0500
+
+    Этап 2: добавил хвост в виде списка
+
+[33mcommit b02276032278edfd8e735a7115d385d2054c416e[m
+Author: ivangumerov79-boop <ivangumerov79@gmail.com>
+Date:   Wed Dec 9 15:05:08 2026 +0500
+
+    Этап 1: добавил движущуюся голову и границы
+
+[33mcommit 1a30472fcead70bf9e87eabcd3e602923093e356[m
+Author: ivangumerov79-boop <ivangumerov79@gmail.com>
+Date:   Wed Dec 9 14:14:16 2026 +0500
+
+    Первый коммит: создан пустой проект
